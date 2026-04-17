@@ -1,0 +1,15 @@
+---
+description: Unit test file placement and naming conventions.
+globs: "**/*.ts, **/*.tsx"
+alwaysApply: true
+---
+
+For unit tests in this project:
+
+- Place each unit test file inside a `__tests__` directory located next to the source file being tested.
+- Name unit test files as `<file-name>.spec.ts`.
+
+Examples:
+
+- `src/math/add.ts` -> `src/math/__tests__/add.spec.ts`
+- `src/utils/format.ts` -> `src/utils/__tests__/format.spec.ts`
